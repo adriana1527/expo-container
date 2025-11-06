@@ -1,11 +1,15 @@
-const estilos = StyleSheet.create({
-    cartao:{
-        backgroudiColor:'#fff',
-        padding:16,
-        marginTop:15,
-        borderRandius:10,
-        alignItems: 'center',
-        chad
-    
-    }
-})
+import react from "react";
+import {View, Text, Image } from "react-native"
+import estilos from '../style/style';
+import fotos from './img/fotos';
+
+
+
+export default function CartaoUsuario{nome, descricao, img}(
+    return(
+        <View style={estilos.cartao}>
+            <Image source={{fotos.img}} style={estilos.img}
+        </View>
+    )
+)
+
