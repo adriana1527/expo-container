@@ -1,4 +1,3 @@
-import { requireNativeComponent } from "react-native/types_generated/index";
 
 export default{
     perfil00: require('./joão.jpg'),
