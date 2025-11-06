@@ -1,11 +1,10 @@
-import react from "react";
-import {text} from "react-native";
+import React from 'react';
+import { Text } from 'react-native';
 
-export default function saudacao({nome}) {
-    return(
-        <text style={{fontSize:18, marginBottom:5}}>
-        Olá {nome}
-        </text>
-    )
-
+export default function Saudacao({ nome }) {
+  return (
+    <Text style={{ fontSize: 18, marginBottom: 5 }}>
+      Olá, {nome}!
+    </Text>
+  );
 }
