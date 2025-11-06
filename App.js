@@ -6,21 +6,23 @@ import FotoPerfil from "./componentes/FotoPerfil";
 import CartaoUsuario from "./componentes/CartaoUsuario";
 
 export default function App() {
-  return(<ScrollView>
-   
-   <Titulo/>
-    <Saudacao nome='Richardson'/>
-    <FotoPerfil/>
 
-    <CartaoUsuario>
-      nome='joão da silva'
-      descrição='Programador Mobile'
-      img='perfil00'
-      />
-      
-      </CartaoUsuario>
-  
-    </ScrollView>
+  return(
+    <h1> Olá</h1>
   )
+  // return(<ScrollView>
+  //  <Titulo/>
+  //   <Saudacao nome='Adriana'/>
+  //   <FotoPerfil/>
+
+  //   <CartaoUsuario
+  //     nome='joão da silva'
+  //     descrição='Programador Mobile'
+  //     img='perfil00'
+  //     />
+
+  
+  //   </ScrollView>
+  // )
 }
 
